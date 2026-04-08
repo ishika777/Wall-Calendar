@@ -1,0 +1,22 @@
+export const quotes = [
+  { text: "The present moment is the only time over which we have dominion.", author: "Leo Tolstoy", mood: "calm" },
+  { text: "In the middle of difficulty lies opportunity.", author: "Albert Einstein", mood: "motivational" },
+  { text: "Do less, but better.", author: "Dieter Rams", mood: "productive" },
+  { text: "Create with the heart; build with the mind.", author: "Criss Jami", mood: "productive" },
+  { text: "One day or day one. You decide.", author: "Unknown", mood: "motivational" },
+  { text: "Simplicity is the ultimate sophistication.", author: "Leonardo da Vinci", mood: "calm" },
+  { text: "Nature does not hurry, yet everything is accomplished.", author: "Lao Tzu", mood: "calm" },
+  { text: "What you do today can improve all your tomorrows.", author: "Ralph Marston", mood: "productive" },
+  { text: "The only limit to our realization of tomorrow will be our doubts of today.", author: "Franklin D. Roosevelt", mood: "motivational" },
+  { text: "Strive for continuous improvement, instead of perfection.", author: "Kim Collins", mood: "productive" },
+  { text: "You can't use up creativity. The more you use, the more you have.", author: "Maya Angelou", mood: "productive" },
+  { text: "Peace is the result of retraining your mind to process life as it is, rather than as you think it should be.", author: "Wayne W. Dyer", mood: "calm" },
+  { text: "Focus on being productive instead of busy.", author: "Tim Ferriss", mood: "productive" },
+  { text: "Don't count the days, make the days count.", author: "Muhammad Ali", mood: "motivational" },
+  { text: "Everything has beauty, but not everyone sees it.", author: "Confucius", mood: "calm" },
+  { text: "Action is the foundational key to all success.", author: "Pablo Picasso", mood: "productive" },
+  { text: "Your time is limited, don't waste it living someone else's life.", author: "Steve Jobs", mood: "motivational" },
+  { text: "Nothing diminishes anxiety faster than action.", author: "Walter Anderson", mood: "productive" },
+  { text: "The secret of getting ahead is getting started.", author: "Mark Twain", mood: "motivational" },
+  { text: "Quiet the mind, and the soul will speak.", author: "Ma Jaya Sati Bhagavati", mood: "calm" }
+];

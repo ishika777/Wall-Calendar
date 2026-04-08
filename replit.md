@@ -25,3 +25,31 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - `pnpm --filter @workspace/api-server run dev` — run API server locally
 
 See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details.
+
+## Artifacts
+
+### Wall Calendar (`artifacts/wall-calendar`)
+- **Type**: React + Vite web app (frontend only)
+- **Preview path**: `/`
+- **Description**: A physical wall calendar experience — full feature set including:
+  - Hero image panel with seasonal Unsplash images (switchable per month)
+  - Spiral binding CSS/SVG decoration
+  - Date grid with Mon-Sun columns, ghost dates, today glow ring, date range selection
+  - Day Range types: Vacation, Focus Sprint, Study Block, Work Mode, Rest & Recovery
+  - Sticky notes panel with Framer Motion carousel
+  - Note creation modal with emoji picker (emoji-picker-react)
+  - Daily quote system (50+ quotes, changes daily)
+  - Settings drawer: image picker, accent colors, week numbers, holidays toggle, quote toggle
+  - Light and dark themes with localStorage persistence
+  - All data persisted in localStorage (prefix: `wallcal-`)
+- **Fonts**: Playfair Display, Inter, DM Sans, Caveat, Lora (Google Fonts)
+- **Key dependencies**: framer-motion, emoji-picker-react, lucide-react, shadcn/ui components
+
+### API Server (`artifacts/api-server`)
+- Express 5 API server (not used by wall-calendar, available for future features)
+
+## Architecture Notes
+
+- Wall Calendar is purely frontend — no backend calls needed
+- All state managed via CalendarContext (React context) with localStorage sync
+- Accent color applied via CSS custom property `--user-accent`
